@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AK VLOGS</title>
+
+<style>
+
+    body{
+        margin:0;
+        padding:0;
+        height:100vh;
+        background:#000;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        font-family:Arial, Helvetica, sans-serif;
+        color:white;
+    }
+
+    .box{
+        width:90%;
+        max-width:380px;
+        padding:30px 25px;
+        border-radius:22px;
+        backdrop-filter:blur(12px);
+        background:rgba(255,255,255,0.06);
+        border:1px solid rgba(255,255,255,0.25);
+        box-shadow:0 0 28px rgba(255,0,180,0.35);
+        text-align:center;
+    }
+
+    .name{
+        font-size:30px;
+        font-weight:900;
+        line-height:35px;
+        margin-bottom:30px;
+        background:linear-gradient(90deg,#ff00ff,#ff8800);
+        -webkit-background-clip:text;
+        color:transparent;
+    }
+
+    .btn{
+        width:100%;
+        padding:15px;
+        margin:12px 0;
+        border:none;
+        border-radius:40px;
+        font-size:18px;
+        font-weight:bold;
+        color:white;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        gap:10px;
+        cursor:pointer;
+        transition:0.3s;
+    }
+
+    .btn img{
+        width:28px;
+        height:28px;
+    }
+
+    .insta{
+        background:#ff2fab;
+        box-shadow:0 0 10px #ff2fab;
+    }
+    .insta:hover{
+        background:#ff5fc2;
+    }
+
+    .yt{
+        background:#ff0000;
+        box-shadow:0 0 10px #ff0000;
+    }
+    .yt:hover{
+        background:#ff3333;
+    }
+
+    .wa{
+        background:#25d366;
+        box-shadow:0 0 10px #25d366;
+    }
+    .wa:hover{
+        background:#3ce27a;
+    }
+
+</style>
+
+</head>
+<body>
+
+<div class="box">
+
+    <div class="name">
+        AMAN YADAV<br>(AK VLOGS 0001)
+    </div>
+
+    <button class="btn insta" onclick="window.open('https://www.instagram.com/ak_vlogs_0001','_blank')">
+        <img src='https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png'>
+        Instagram — Follow
+    </button>
+
+    <button class="btn yt" onclick="window.open('https://youtube.com/@thebackbenchers_0','_blank')">
+        <img src='https://upload.wikimedia.org/wikipedia/commons/b/b8/YouTube_Logo_2017.svg'>
+        YouTube — Subscribe
+    </button>
+
+    <button class="btn wa" onclick="window.open('https://wa.me/917268854988','_blank')">
+        <img src='https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg'>
+        WhatsApp — Chat
+    </button>
+
+</div>
+
+</body>
+</html>
